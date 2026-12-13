@@ -1,29 +1,8 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
+title:  "A Guide to this Website"
 date:   2026-12-13 10:13:45 +0100
 categories: jekyll update
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
 
-Jekyll requires blog post files to be named according to the following format:
-
-`YEAR-MONTH-DAY-title.MARKUP`
-
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
-
-Jekyll also offers powerful support for code snippets:
-
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
-
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
-
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+I set out to analyse the development of forest conservation discourse in colonial Ghana. To research possible shifts in importance given to this topic, I decided to use 49 annual reports by the British colonial government which span over 60 years and contain multiple thousands of pages. Given the sheer volume of available texts, it made sense to use text analysis methods and tools to enable an analysis of the entire corpus. For this, I used [Voyant Tools](https://voyant-tools.org) and the LLMs available through [GPU Stack](https://gpustack.unibe.ch). All the information needed to understand my approach and, as best as possible, replicate it can be found in the tabs on this website. The "About" page gives you some information about the framework in which this project was carried out. The "Data" page guides you to the source of all used data. And most importantly, the "Process" page aims to document every single step of the project's process step by step. 
