@@ -18,8 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Text analysis about forest conservation 
-in colonial government reports of the Gold Coast
+title: Text analysis about forest conservation in colonial government reports of the Gold Coast
 email: Joshua.neuhaus@students.unibe.ch
 description: >- # this means to ignore newlines until "baseurl:"
  This site publishes the process and results of my DH-Lab project, where I analysed 
